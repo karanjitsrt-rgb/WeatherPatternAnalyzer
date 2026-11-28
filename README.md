@@ -1,4 +1,4 @@
-#ClimateWatch – Weather Pattern Analyzer
+# ClimateWatch – Weather Pattern Analyzer
 Analyze historical weather data to discover temperature, rainfall and seasonal patterns.
 It uses:
 - Spark SQL
