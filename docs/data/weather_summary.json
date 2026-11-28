@@ -1,0 +1,833 @@
+{
+  "city": "Demo location \u00b7 sample data",
+  "summary": {
+    "days": 365,
+    "avg_temp_max": 21.83,
+    "avg_temp_min": 10.31,
+    "total_precipitation": 427.82,
+    "avg_wind_speed": 16.27,
+    "highest_temp": 37.48,
+    "lowest_temp": -7.24
+  },
+  "monthly": [
+    {
+      "month": "2025-01",
+      "avg_temp_max": 13.34,
+      "avg_temp_min": 3.34,
+      "total_precipitation": 12.83,
+      "avg_wind_speed": 15.92,
+      "days": 31
+    },
+    {
+      "month": "2025-02",
+      "avg_temp_max": 17.0,
+      "avg_temp_min": 7.0,
+      "total_precipitation": 0,
+      "avg_wind_speed": 14.56,
+      "days": 28
+    },
+    {
+      "month": "2025-03",
+      "avg_temp_max": 22.0,
+      "avg_temp_min": 12.0,
+      "total_precipitation": 0,
+      "avg_wind_speed": 16.98,
+      "days": 31
+    },
+    {
+      "month": "2025-04",
+      "avg_temp_max": 27.0,
+      "avg_temp_min": 17.0,
+      "total_precipitation": 0,
+      "avg_wind_speed": 12.74,
+      "days": 30
+    },
+    {
+      "month": "2025-05",
+      "avg_temp_max": 30.66,
+      "avg_temp_min": 20.66,
+      "total_precipitation": 6.18,
+      "avg_wind_speed": 13.3,
+      "days": 31
+    },
+    {
+      "month": "2025-06",
+      "avg_temp_max": 32.0,
+      "avg_temp_min": 22.0,
+      "total_precipitation": 22.24,
+      "avg_wind_speed": 13.34,
+      "days": 30
+    },
+    {
+      "month": "2025-07",
+      "avg_temp_max": 30.66,
+      "avg_temp_min": 20.66,
+      "total_precipitation": 33.72,
+      "avg_wind_speed": 13.63,
+      "days": 31
+    },
+    {
+      "month": "2025-08",
+      "avg_temp_max": 27.0,
+      "avg_temp_min": 17.0,
+      "total_precipitation": 47.96,
+      "avg_wind_speed": 14.85,
+      "days": 31
+    },
+    {
+      "month": "2025-09",
+      "avg_temp_max": 22.0,
+      "avg_temp_min": 12.0,
+      "total_precipitation": 50.23,
+      "avg_wind_speed": 12.35,
+      "days": 30
+    },
+    {
+      "month": "2025-10",
+      "avg_temp_max": 17.0,
+      "avg_temp_min": 7.0,
+      "total_precipitation": 46.22,
+      "avg_wind_speed": 14.71,
+      "days": 31
+    },
+    {
+      "month": "2025-11",
+      "avg_temp_max": 13.34,
+      "avg_temp_min": 3.34,
+      "total_precipitation": 38.22,
+      "avg_wind_speed": 15.67,
+      "days": 30
+    },
+    {
+      "month": "2025-12",
+      "avg_temp_max": 12.0,
+      "avg_temp_min": 2.0,
+      "total_precipitation": 29.85,
+      "avg_wind_speed": 14.07,
+      "days": 31
+    }
+  ],
+  "daily": [
+    {
+      "date": "2025-10-03",
+      "temp_max": 16.56,
+      "temp_min": 4.69,
+      "precipitation": 0,
+      "wind_speed": 8.82,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-10-04",
+      "temp_max": 22.21,
+      "temp_min": 9.43,
+      "precipitation": 2.38,
+      "wind_speed": 21.55,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-10-05",
+      "temp_max": 22.17,
+      "temp_min": 11.2,
+      "precipitation": 1.96,
+      "wind_speed": 15.32,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-06",
+      "temp_max": 19.17,
+      "temp_min": 6.98,
+      "precipitation": 0,
+      "wind_speed": 18.33,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-10-07",
+      "temp_max": 19.62,
+      "temp_min": 7.9,
+      "precipitation": 0,
+      "wind_speed": 8.5,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-10-08",
+      "temp_max": 20.9,
+      "temp_min": 9.97,
+      "precipitation": 0,
+      "wind_speed": 13.02,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-09",
+      "temp_max": 21.48,
+      "temp_min": 9.73,
+      "precipitation": 0,
+      "wind_speed": 24.51,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-10",
+      "temp_max": 11.74,
+      "temp_min": -0.74,
+      "precipitation": 0,
+      "wind_speed": 14.57,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-10-11",
+      "temp_max": 14.91,
+      "temp_min": 2.12,
+      "precipitation": 2.01,
+      "wind_speed": 19.5,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-12",
+      "temp_max": 17.25,
+      "temp_min": 6.41,
+      "precipitation": 0,
+      "wind_speed": 15.99,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-13",
+      "temp_max": 20.77,
+      "temp_min": 9.48,
+      "precipitation": 2.16,
+      "wind_speed": 8.26,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-10-14",
+      "temp_max": 20.29,
+      "temp_min": 8.0,
+      "precipitation": 0.1,
+      "wind_speed": 19.38,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-15",
+      "temp_max": 18.03,
+      "temp_min": 5.4,
+      "precipitation": 0,
+      "wind_speed": 21.69,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-16",
+      "temp_max": 12.95,
+      "temp_min": 2.13,
+      "precipitation": 2.52,
+      "wind_speed": 13.63,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-10-17",
+      "temp_max": 15.7,
+      "temp_min": 3.21,
+      "precipitation": 0.7,
+      "wind_speed": 23.41,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-18",
+      "temp_max": 16.77,
+      "temp_min": 4.04,
+      "precipitation": 0,
+      "wind_speed": 20.2,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-19",
+      "temp_max": 23.41,
+      "temp_min": 11.1,
+      "precipitation": 0.54,
+      "wind_speed": 17.37,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-10-20",
+      "temp_max": 13.55,
+      "temp_min": 1.81,
+      "precipitation": 0,
+      "wind_speed": 10.85,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-21",
+      "temp_max": 14.75,
+      "temp_min": 1.81,
+      "precipitation": 0.43,
+      "wind_speed": 24.06,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-22",
+      "temp_max": 12.57,
+      "temp_min": 1.31,
+      "precipitation": 3.03,
+      "wind_speed": 16.06,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-10-23",
+      "temp_max": 14.22,
+      "temp_min": 1.97,
+      "precipitation": 0.28,
+      "wind_speed": 19.96,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-10-24",
+      "temp_max": 14.98,
+      "temp_min": 3.57,
+      "precipitation": 0,
+      "wind_speed": 15.5,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-25",
+      "temp_max": 12.11,
+      "temp_min": 0.71,
+      "precipitation": 2.61,
+      "wind_speed": 12.13,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-10-26",
+      "temp_max": 20.38,
+      "temp_min": 9.6,
+      "precipitation": 0,
+      "wind_speed": 14.86,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-10-27",
+      "temp_max": 12.72,
+      "temp_min": -0.17,
+      "precipitation": 0.61,
+      "wind_speed": 20.01,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-28",
+      "temp_max": 10.55,
+      "temp_min": 0.44,
+      "precipitation": 0,
+      "wind_speed": 21.44,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-10-29",
+      "temp_max": 10.84,
+      "temp_min": -0.45,
+      "precipitation": 0,
+      "wind_speed": 19.95,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-30",
+      "temp_max": 16.72,
+      "temp_min": 5.6,
+      "precipitation": 1.78,
+      "wind_speed": 8.78,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-10-31",
+      "temp_max": 12.4,
+      "temp_min": -0.2,
+      "precipitation": 0.48,
+      "wind_speed": 21.14,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-01",
+      "temp_max": 21.44,
+      "temp_min": 11.17,
+      "precipitation": 0,
+      "wind_speed": 18.72,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-02",
+      "temp_max": 16.23,
+      "temp_min": 4.17,
+      "precipitation": 0,
+      "wind_speed": 21.2,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-03",
+      "temp_max": 14.63,
+      "temp_min": 3.3,
+      "precipitation": 1.18,
+      "wind_speed": 9.75,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-04",
+      "temp_max": 22.6,
+      "temp_min": 11.26,
+      "precipitation": 0,
+      "wind_speed": 24.27,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-05",
+      "temp_max": 13.42,
+      "temp_min": 2.29,
+      "precipitation": 0,
+      "wind_speed": 15.75,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-11-06",
+      "temp_max": 17.57,
+      "temp_min": 5.01,
+      "precipitation": 0,
+      "wind_speed": 9.52,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-11-07",
+      "temp_max": 8.05,
+      "temp_min": -2.33,
+      "precipitation": 1.48,
+      "wind_speed": 21.76,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-08",
+      "temp_max": 17.66,
+      "temp_min": 6.79,
+      "precipitation": 7.14,
+      "wind_speed": 22.49,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-11-09",
+      "temp_max": 17.22,
+      "temp_min": 5.72,
+      "precipitation": 2.63,
+      "wind_speed": 16.28,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-11-10",
+      "temp_max": 16.01,
+      "temp_min": 4.87,
+      "precipitation": 0,
+      "wind_speed": 21.98,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-11",
+      "temp_max": 8.78,
+      "temp_min": -3.16,
+      "precipitation": 2.73,
+      "wind_speed": 20.9,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-11-12",
+      "temp_max": 10.68,
+      "temp_min": 0.03,
+      "precipitation": 0,
+      "wind_speed": 10.69,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-11-13",
+      "temp_max": 6.43,
+      "temp_min": -4.08,
+      "precipitation": 0,
+      "wind_speed": 8.97,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-11-14",
+      "temp_max": 14.55,
+      "temp_min": 3.08,
+      "precipitation": 0.57,
+      "wind_speed": 21.81,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-11-15",
+      "temp_max": 12.26,
+      "temp_min": -0.43,
+      "precipitation": 0,
+      "wind_speed": 22.86,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-11-16",
+      "temp_max": 11.51,
+      "temp_min": -0.54,
+      "precipitation": 7.13,
+      "wind_speed": 12.3,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-11-17",
+      "temp_max": 14.3,
+      "temp_min": 3.38,
+      "precipitation": 0,
+      "wind_speed": 21.85,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-11-18",
+      "temp_max": 14.4,
+      "temp_min": 1.41,
+      "precipitation": 1.59,
+      "wind_speed": 9.93,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-19",
+      "temp_max": 12.65,
+      "temp_min": 0.39,
+      "precipitation": 2.95,
+      "wind_speed": 22.2,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-20",
+      "temp_max": 11.68,
+      "temp_min": 0.33,
+      "precipitation": 3.83,
+      "wind_speed": 12.35,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-11-21",
+      "temp_max": 14.11,
+      "temp_min": 2.69,
+      "precipitation": 0.21,
+      "wind_speed": 17.27,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-22",
+      "temp_max": 15.4,
+      "temp_min": 2.87,
+      "precipitation": 0,
+      "wind_speed": 17.85,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-11-23",
+      "temp_max": 10.14,
+      "temp_min": -0.22,
+      "precipitation": 2.95,
+      "wind_speed": 17.82,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-11-24",
+      "temp_max": 9.06,
+      "temp_min": -1.09,
+      "precipitation": 3.91,
+      "wind_speed": 20.28,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-11-25",
+      "temp_max": 17.6,
+      "temp_min": 7.16,
+      "precipitation": 0.56,
+      "wind_speed": 10.09,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-26",
+      "temp_max": 12.57,
+      "temp_min": 0.94,
+      "precipitation": 0.45,
+      "wind_speed": 15.09,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-27",
+      "temp_max": 13.37,
+      "temp_min": 2.88,
+      "precipitation": 0,
+      "wind_speed": 9.24,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-28",
+      "temp_max": 14.01,
+      "temp_min": 3.77,
+      "precipitation": 0,
+      "wind_speed": 22.99,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-11-29",
+      "temp_max": 16.19,
+      "temp_min": 3.44,
+      "precipitation": 1.4,
+      "wind_speed": 24.16,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-11-30",
+      "temp_max": 10.87,
+      "temp_min": 0.27,
+      "precipitation": 6.28,
+      "wind_speed": 24.36,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-12-01",
+      "temp_max": 15.66,
+      "temp_min": 3.68,
+      "precipitation": 0,
+      "wind_speed": 23.92,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-12-02",
+      "temp_max": 16.21,
+      "temp_min": 4.55,
+      "precipitation": 0,
+      "wind_speed": 17.0,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-12-03",
+      "temp_max": 12.96,
+      "temp_min": 2.32,
+      "precipitation": 0,
+      "wind_speed": 9.5,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-12-04",
+      "temp_max": 13.57,
+      "temp_min": 2.42,
+      "precipitation": 0.72,
+      "wind_speed": 12.25,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-12-05",
+      "temp_max": 9.19,
+      "temp_min": -3.79,
+      "precipitation": 0,
+      "wind_speed": 24.1,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-12-06",
+      "temp_max": 10.72,
+      "temp_min": -0.66,
+      "precipitation": 0.74,
+      "wind_speed": 16.68,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-12-07",
+      "temp_max": 13.44,
+      "temp_min": 1.33,
+      "precipitation": 0.07,
+      "wind_speed": 18.47,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-12-08",
+      "temp_max": 10.85,
+      "temp_min": -2.14,
+      "precipitation": 1.58,
+      "wind_speed": 8.73,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-12-09",
+      "temp_max": 13.17,
+      "temp_min": 1.3,
+      "precipitation": 1.74,
+      "wind_speed": 22.71,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-12-10",
+      "temp_max": 15.0,
+      "temp_min": 4.53,
+      "precipitation": 1.31,
+      "wind_speed": 17.15,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-12-11",
+      "temp_max": 11.34,
+      "temp_min": 0.12,
+      "precipitation": 2.71,
+      "wind_speed": 15.08,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-12-12",
+      "temp_max": 11.67,
+      "temp_min": -0.79,
+      "precipitation": 0,
+      "wind_speed": 10.71,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-12-13",
+      "temp_max": 13.64,
+      "temp_min": 3.19,
+      "precipitation": 0,
+      "wind_speed": 22.94,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-12-14",
+      "temp_max": 8.24,
+      "temp_min": -2.35,
+      "precipitation": 1.87,
+      "wind_speed": 23.85,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-12-15",
+      "temp_max": 11.36,
+      "temp_min": -1.63,
+      "precipitation": 3.67,
+      "wind_speed": 16.67,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-12-16",
+      "temp_max": 10.84,
+      "temp_min": 0.04,
+      "precipitation": 0,
+      "wind_speed": 13.06,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-12-17",
+      "temp_max": 13.94,
+      "temp_min": 0.96,
+      "precipitation": 0,
+      "wind_speed": 17.46,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-12-18",
+      "temp_max": 9.15,
+      "temp_min": -3.12,
+      "precipitation": 0,
+      "wind_speed": 22.57,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-12-19",
+      "temp_max": 18.02,
+      "temp_min": 5.67,
+      "precipitation": 0.8,
+      "wind_speed": 20.45,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-12-20",
+      "temp_max": 11.76,
+      "temp_min": 1.51,
+      "precipitation": 1.72,
+      "wind_speed": 17.16,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-12-21",
+      "temp_max": 14.23,
+      "temp_min": 1.48,
+      "precipitation": 0.15,
+      "wind_speed": 9.69,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-12-22",
+      "temp_max": 16.14,
+      "temp_min": 3.65,
+      "precipitation": 0,
+      "wind_speed": 10.74,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-12-23",
+      "temp_max": 12.65,
+      "temp_min": 2.2,
+      "precipitation": 1.48,
+      "wind_speed": 24.22,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-12-24",
+      "temp_max": 9.58,
+      "temp_min": -1.57,
+      "precipitation": 4.31,
+      "wind_speed": 23.19,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-12-25",
+      "temp_max": 11.38,
+      "temp_min": -0.0,
+      "precipitation": 0.3,
+      "wind_speed": 14.82,
+      "weather_cluster": 2
+    },
+    {
+      "date": "2025-12-26",
+      "temp_max": 15.19,
+      "temp_min": 2.7,
+      "precipitation": 0.72,
+      "wind_speed": 18.56,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-12-27",
+      "temp_max": 10.48,
+      "temp_min": -0.26,
+      "precipitation": 0.73,
+      "wind_speed": 19.1,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-12-28",
+      "temp_max": 11.34,
+      "temp_min": -0.15,
+      "precipitation": 0,
+      "wind_speed": 19.49,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-12-29",
+      "temp_max": 8.69,
+      "temp_min": -2.73,
+      "precipitation": 0,
+      "wind_speed": 16.56,
+      "weather_cluster": 1
+    },
+    {
+      "date": "2025-12-30",
+      "temp_max": 10.43,
+      "temp_min": -2.27,
+      "precipitation": 0.88,
+      "wind_speed": 16.23,
+      "weather_cluster": 0
+    },
+    {
+      "date": "2025-12-31",
+      "temp_max": 14.94,
+      "temp_min": 2.56,
+      "precipitation": 7.86,
+      "wind_speed": 21.08,
+      "weather_cluster": 1
+    }
+  ],
+  "anomalies": []
+}

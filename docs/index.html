@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1830">
+  <title>Atmos — Weather Pattern Analyzer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root{--bg:#09162b;--glass:rgba(255,255,255,.085);--line:rgba(255,255,255,.14);--muted:#a9bad0;--text:#f4f8ff;--cyan:#7ee7f5;--blue:#8caeff;--gold:#ffd58a}
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;color:var(--text);font-family:"DM Sans",sans-serif;background:radial-gradient(ellipse at 12% 8%,#28517a 0,transparent 35%),radial-gradient(ellipse at 88% 12%,#344e86 0,transparent 30%),linear-gradient(145deg,#081326,#102747 55%,#0a1930);overflow-x:hidden}
+    body:before,body:after{content:"";position:fixed;border-radius:50%;filter:blur(2px);pointer-events:none;z-index:-1}
+    body:before{width:340px;height:340px;right:-100px;top:35%;background:rgba(89,190,224,.12)}
+    body:after{width:260px;height:260px;left:-90px;bottom:-80px;background:rgba(132,151,255,.13)}
+    .shell{width:min(1180px,calc(100% - 36px));margin:0 auto;padding:34px 0 48px}
+    header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:30px}
+    .brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(126,231,245,.28),rgba(140,174,255,.22));border:1px solid var(--line);font-size:24px;box-shadow:0 10px 30px #020b1d55}
+    h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:Outfit,sans-serif}.brand h1{font-size:20px;margin:0;letter-spacing:.2px}.brand p{font-size:11px;color:var(--muted);margin:3px 0 0;letter-spacing:1.5px;text-transform:uppercase}
+    .status{display:flex;align-items:center;gap:8px;padding:9px 13px;border:1px solid var(--line);border-radius:99px;background:var(--glass);color:#d9f7ff;font-size:12px;backdrop-filter:blur(18px)}.dot{width:7px;height:7px;border-radius:50%;background:#76e6ba;box-shadow:0 0 12px #76e6ba}
+    .hero{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:28px 0 22px}.eyebrow{font-size:11px;color:var(--cyan);text-transform:uppercase;letter-spacing:2px;font-weight:700}.hero h2{font-size:clamp(28px,4vw,43px);line-height:1.08;margin:9px 0}.hero p{color:var(--muted);margin:0;max-width:590px;line-height:1.6;font-size:14px}
+    .location-pill{padding:12px 16px;border:1px solid var(--line);border-radius:15px;background:var(--glass);backdrop-filter:blur(18px);font-size:13px;white-space:nowrap}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.glass{background:linear-gradient(135deg,rgba(255,255,255,.115),rgba(255,255,255,.045));border:1px solid var(--line);border-radius:21px;box-shadow:0 18px 45px rgba(0,0,0,.14);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+    .metric{padding:19px;min-height:132px}.metric-top{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.metric-icon{font-size:19px}.metric strong{display:block;font:600 30px Outfit,sans-serif;margin:15px 0 4px}.metric small{color:#b6c8dc;font-size:11px}
+    .panel{padding:21px;margin-top:15px}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}.panel h3{font-size:16px;margin:0}.sub{font-size:11px;color:var(--muted);margin-top:5px}.chart-wrap{height:270px;position:relative}
+    .two{display:grid;grid-template-columns:1.35fr .85fr;gap:15px}.anomaly-list{display:grid;gap:9px}.anomaly{padding:12px;border:1px solid rgba(255,213,138,.2);border-radius:13px;background:rgba(255,213,138,.06);display:flex;justify-content:space-between;gap:12px;font-size:12px}.anomaly b{color:var(--gold);font-weight:600}.empty{color:var(--muted);font-size:13px;padding:18px 0}
+    .table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px}th{text-align:left;color:var(--muted);font-weight:500;padding:12px;border-bottom:1px solid var(--line)}td{padding:13px 12px;border-bottom:1px solid rgba(255,255,255,.07)}tr:last-child td{border-bottom:0}.cluster{padding:4px 8px;border-radius:20px;background:rgba(126,231,245,.12);color:var(--cyan);font-size:10px}
+    footer{text-align:center;color:#8297b2;font-size:11px;padding:26px 0 0;line-height:1.7}.error{padding:16px;border:1px solid rgba(255,130,130,.3);background:rgba(255,100,100,.08);border-radius:14px;color:#ffd1d1;font-size:13px}
+    @media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.hero{align-items:start;flex-direction:column}}
+    @media(max-width:520px){.shell{width:calc(100% - 24px);padding-top:20px}.grid{gap:9px}.metric{padding:14px;min-height:118px}.metric strong{font-size:25px}.panel{padding:15px}.status{font-size:10px}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="brand"><div class="logo">☁</div><div><h1>ATMOS</h1><p>Weather intelligence</p></div></div>
+      <div class="status"><span class="dot"></span> Analytics dashboard <span style="opacity:.6">·</span> Spark powered</div>
+    </header>
+
+    <section class="hero">
+      <div><div class="eyebrow">Climate data explorer</div><h2>Understand the patterns<br>behind the weather.</h2><p>Explore historical conditions, monthly trends and unusual weather observations, analyzed with Apache Spark and Scala.</p></div>
+      <div class="location-pill">📍 <span id="city">Loading location…</span></div>
+    </section>
+
+    <div id="error" hidden class="error"></div>
+    <section class="grid">
+      <article class="glass metric"><div class="metric-top"><span>Records analyzed</span><span class="metric-icon">🗓️</span></div><strong id="days">—</strong><small>Daily observations</small></article>
+      <article class="glass metric"><div class="metric-top"><span>Average high</span><span class="metric-icon">🌡️</span></div><strong id="avgHigh">—</strong><small>Mean daily maximum</small></article>
+      <article class="glass metric"><div class="metric-top"><span>Total precipitation</span><span class="metric-icon">🌧️</span></div><strong id="rain">—</strong><small>Across selected period</small></article>
+      <article class="glass metric"><div class="metric-top"><span>Highest temperature</span><span class="metric-icon">☀️</span></div><strong id="highest">—</strong><small>Maximum observed</small></article>
+    </section>
+
+    <section class="glass panel">
+      <div class="panel-head"><div><h3>Monthly temperature trend</h3><div class="sub">Average daily maximum and minimum · °C</div></div><span class="eyebrow">Monthly view</span></div>
+      <div class="chart-wrap"><canvas id="temperatureChart"></canvas></div>
+    </section>
+
+    <section class="two">
+      <div class="glass panel">
+        <div class="panel-head"><div><h3>Precipitation by month</h3><div class="sub">Accumulated rainfall · mm</div></div></div>
+        <div class="chart-wrap"><canvas id="rainChart"></canvas></div>
+      </div>
+      <div class="glass panel">
+        <div class="panel-head"><div><h3>Unusual observations</h3><div class="sub">Statistical outliers flagged by Spark</div></div><span>⚠️</span></div>
+        <div class="anomaly-list" id="anomalies"><div class="empty">Loading anomaly analysis…</div></div>
+      </div>
+    </section>
+
+    <section class="glass panel">
+      <div class="panel-head"><div><h3>Recent daily observations</h3><div class="sub">Weather-pattern clusters generated by Spark MLlib K-Means</div></div><span class="eyebrow">Daily data</span></div>
+      <div class="table-wrap"><table><thead><tr><th>Date</th><th>High</th><th>Low</th><th>Rain</th><th>Wind</th><th>Cluster</th></tr></thead><tbody id="dailyRows"><tr><td colspan="6" class="empty">Loading records…</td></tr></tbody></table></div>
+    </section>
+
+    <footer>ATMOS · Weather Pattern Analyzer<br>Data processing: Apache Spark + Scala · Clustering: Spark MLlib · Dashboard: HTML, CSS & Chart.js<br><span>Statistical anomalies are exploratory indicators, not official weather alerts or forecasts.</span></footer>
+  </main>
+<script>
+const fmt=(v,d=1)=>Number(v??0).toFixed(d);
+const chartDefaults={responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:"#dce9f7",usePointStyle:true,boxWidth:8,font:{family:"DM Sans"}}}},scales:{x:{ticks:{color:"#a9bad0"},grid:{color:"rgba(255,255,255,.06)"}},y:{ticks:{color:"#a9bad0"},grid:{color:"rgba(255,255,255,.07)"}}}};
+async function loadDashboard(){
+  try{
+    const response=await fetch("./data/weather_summary.json");
+    if(!response.ok) throw new Error("Could not load data/weather_summary.json. Run the Colab notebook and commit the generated JSON file.");
+    const data=await response.json(), s=data.summary||{};
+    document.getElementById("city").textContent=data.city||"Weather station";
+    document.getElementById("days").textContent=Number(s.days||0).toLocaleString();
+    document.getElementById("avgHigh").textContent=fmt(s.avg_temp_max)+"°C";
+    document.getElementById("rain").textContent=fmt(s.total_precipitation)+" mm";
+    document.getElementById("highest").textContent=fmt(s.highest_temp)+"°C";
+    const months=data.monthly||[], labels=months.map(x=>x.month);
+    new Chart(document.getElementById("temperatureChart"),{type:"line",data:{labels,datasets:[
+      {label:"Average high",data:months.map(x=>x.avg_temp_max),borderColor:"#7ee7f5",backgroundColor:"rgba(126,231,245,.12)",fill:true,tension:.35,pointRadius:2},
+      {label:"Average low",data:months.map(x=>x.avg_temp_min),borderColor:"#9eafff",backgroundColor:"transparent",tension:.35,pointRadius:2}
+    ]},options:chartDefaults});
+    new Chart(document.getElementById("rainChart"),{type:"bar",data:{labels,datasets:[{label:"Rainfall (mm)",data:months.map(x=>x.total_precipitation),backgroundColor:"rgba(126,231,245,.62)",borderRadius:7}]},options:chartDefaults});
+    const anomalies=data.anomalies||[], anomalyBox=document.getElementById("anomalies");
+    anomalyBox.innerHTML=anomalies.length?anomalies.slice(0,7).map(a=>`<div class="anomaly"><span>${a.date}<br><small style="color:#a9bad0">High ${fmt(a.temp_max)}°C · Rain ${fmt(a.precipitation)} mm</small></span><b>Unusual</b></div>`).join(""):'<div class="empty">No observations crossed the configured anomaly thresholds.</div>';
+    const daily=(data.daily||[]).slice(-12).reverse();
+    document.getElementById("dailyRows").innerHTML=daily.map(d=>`<tr><td>${d.date}</td><td>${fmt(d.temp_max)}°C</td><td>${fmt(d.temp_min)}°C</td><td>${fmt(d.precipitation)} mm</td><td>${fmt(d.wind_speed)} km/h</td><td><span class="cluster">Group ${Number(d.weather_cluster)+1}</span></td></tr>`).join("")||'<tr><td colspan="6">No daily data found.</td></tr>';
+  }catch(err){const box=document.getElementById("error");box.hidden=false;box.textContent=err.message;document.getElementById("city").textContent="Data unavailable";}
+}
+loadDashboard();
+</script>
+</body>
+</html>
